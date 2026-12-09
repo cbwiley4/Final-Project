@@ -92,7 +92,7 @@ font-family:Georgia, 'Times New Roman', Times, serif
 
 #theme-switch{
     height:50px;
-    weight:50px;
+    width:50px;
     padding: 0px;
     border-radius: 50%;
     background-color: var(--base-variant);
