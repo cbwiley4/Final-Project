@@ -3,8 +3,26 @@
 html,body{
 max-width: 100%;
 overflow-x: hidden;
-background-color: rgb(211, 211, 211);
 }
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+:root {
+  --bg-color: white;
+  --text-color: black;
+--a-color: black;
+}
+
+.darkmode {
+  --bg-color: rgb(82, 82, 82);
+  --text-color: white;
+  --a-color: white;
+}
+
+
 
 .head
 {
@@ -39,7 +57,7 @@ background-color: rgb(211, 211, 211);
 }
 
 a{
-    color: black;
+    color: var(--a-color);
 }
 .pagetitles{
 display: flex;
@@ -70,4 +88,34 @@ font-family:Georgia, 'Times New Roman', Times, serif
 
 ::-webkit-scrollbar{
     display: none;
+}
+
+#theme-switch{
+    height:50px;
+    weight:50px;
+    padding: 0px;
+    border-radius: 50%;
+    background-color: var(--base-variant);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+}
+
+#theme-switch svg{
+    fill: var(--primary-color);
+}
+
+#theme-switch svg:last-child{
+    display: none;
+}
+
+.darkmode #theme-switch svg:first-child{
+    display: none;
+}
+
+.darkmode #theme-switch svg:last-child{
+    display: block;
 }
